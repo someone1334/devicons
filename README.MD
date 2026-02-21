@@ -1,6 +1,6 @@
 # devicons
 
-A modern, minimalist web application for browsing and copying developer icon URLs. Built with React, TypeScript, and Bun. Inspired by devicons by Railway. All icons were taken from the devicons Repository.
+A modern, minimalist web application for browsing and copying developer icon URLs. Built with React, TypeScript, and Bun. Inspired by devicons by Railway. All icons were taken from the Railway devicons Repository.
 
 ## Tech Stack
 
