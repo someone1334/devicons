@@ -9,13 +9,6 @@ const app = new Hono();
 
 app.use("/icons/*", serveStatic({ root: "./" }));
 
-app.get("/api/hello", (c) => {
-  return c.json({
-    message: "Hello, world!",
-    method: "GET",
-  });
-});
-
 app.get("/api/icons", async (c) => {
   try {
     const iconsDir = new URL("./icons", import.meta.url);
